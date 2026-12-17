@@ -14,6 +14,8 @@
 
 <br />
 
+![SevaCare demo](demo.gif)
+
 ## 🏆 Why SevaCare? (SIH Perspective)
 Old-age homes in India face critical challenges: staff shortages, poor record-keeping, medical emergencies, and lack of tech literacy among the elderly. **SevaCare** solves this with a **zero-learning-curve** ecosystem. 
 
